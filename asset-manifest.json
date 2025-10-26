@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/WaniaK23/quiz-1-mad.git/static/css/main.e6c13ad2.css",
+    "main.js": "/WaniaK23/quiz-1-mad.git/static/js/main.f30d7517.js",
+    "static/js/453.311b3dbc.chunk.js": "/WaniaK23/quiz-1-mad.git/static/js/453.311b3dbc.chunk.js",
+    "index.html": "/WaniaK23/quiz-1-mad.git/index.html",
+    "main.e6c13ad2.css.map": "/WaniaK23/quiz-1-mad.git/static/css/main.e6c13ad2.css.map",
+    "main.f30d7517.js.map": "/WaniaK23/quiz-1-mad.git/static/js/main.f30d7517.js.map",
+    "453.311b3dbc.chunk.js.map": "/WaniaK23/quiz-1-mad.git/static/js/453.311b3dbc.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.f30d7517.js"
+  ]
+}
